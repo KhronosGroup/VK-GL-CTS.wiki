@@ -1,4 +1,3 @@
-# Releases
 Vulkan CTS releases are git tags of form `vulkan-cts-<major>.<minor>.<release>` where `<major>` and `<minor>` match Vulkan API version, and `<release>` is the CTS release number.
 
 All available tags are listed [here](/KhronosGroup/Vulkan-CTS/releases).
