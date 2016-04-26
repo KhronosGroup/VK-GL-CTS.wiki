@@ -10,7 +10,7 @@ This is the release branch for Vulkan 1.0 CTS. Only bugfixes are accepted in thi
 
 This branch contains latest in-development version of Vulkan CTS. It is kept up-to-date with upstream dEQP project as well. All new tests and framework improvements are made in this branch.
 
-## Conventions
+## Coding Conventions
 
 dEQP is written in "traditional" C++ 98/03. Use of C++11 or newer is not *currently* allowed.
 
@@ -19,6 +19,8 @@ dEQP coding conventions are described in [framework/delibs/coding_guidelines/de-
 See code under `framework/delibs/decpp` for more examples on desired style.
 
 ## Pull Requests
+
+Pull requests for new tests or features should target `vulkan-cts-1.0-dev`, and bugfixes `vulkan-cts-1.0`.
 
 ### History
 
