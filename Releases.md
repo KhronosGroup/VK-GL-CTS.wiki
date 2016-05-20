@@ -1,10 +1,10 @@
-Vulkan CTS releases are git tags of form `vulkan-cts-<major>.<minor>.<release>` where `<major>` and `<minor>` match Vulkan API version, and `<release>` is the CTS release number.
+Vulkan CTS releases are git tags of form `vulkan-cts-<API major>.<API minor>.<CTS major>.<CTS minor>` where `<API major>` and `<API minor>` match Vulkan API version, and `<CTS major>.<CTS minor>` is the CTS version.
 
 All available tags are listed [here](/KhronosGroup/Vulkan-CTS/releases).
 
 ## Latest release
 
-### vulkan-cts-1.0.2
+### vulkan-cts-1.0.0.2
 
  * Vulkan CTS is now licensed under Apache 2 license.
  * Changed tests to follow the latest specification rules about `VkApplicationInfo::apiVersion` patch version checking. The driver is now expected to ignore patch number entirely when checking for version compatibility.
@@ -12,12 +12,12 @@ All available tags are listed [here](/KhronosGroup/Vulkan-CTS/releases).
  * Added new `--deqp-log-flush` command line option.
  * Various test code bug fixes.
 
-See full [change log](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.1...vulkan-cts-1.0.2) for more details.
+See full [change log](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.0.1...vulkan-cts-1.0.0.2) for more details.
 
 ## Previous releases
 
-### vulkan-cts-1.0.1
-This release addresses various test issues. See full [change log](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.0...vulkan-cts-1.0.1) for details.
+### vulkan-cts-1.0.0.1
+This release addresses various test issues. See full [change log](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.0.0...vulkan-cts-1.0.0.1) for details.
 
-### vulkan-cts-1.0.0
+### vulkan-cts-1.0.0.0
 First Vulkan CTS release.
