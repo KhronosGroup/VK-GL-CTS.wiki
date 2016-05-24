@@ -2,6 +2,12 @@ Vulkan CTS releases are git tags of form `vulkan-cts-<API major>.<API minor>.<CT
 
 All available tags are listed [here](/KhronosGroup/Vulkan-CTS/releases).
 
+To clone the repository and check out a specific release, run:
+
+```
+git clone https://github.com/KhronosGroup/Vulkan-CTS.git -b vulkan-cts-<release>
+```
+
 ## Latest release
 
 ### vulkan-cts-1.0.0.2
