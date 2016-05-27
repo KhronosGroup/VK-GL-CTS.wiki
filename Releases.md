@@ -8,6 +8,12 @@ To clone the repository and check out a specific release, run:
 git clone https://github.com/KhronosGroup/Vulkan-CTS.git -b vulkan-cts-<release>
 ```
 
+If you have existing clone of the repository you can check out specific release with:
+
+```
+git checkout vulkan-cts-<release>
+```
+
 ## Latest release
 
 ### vulkan-cts-1.0.0.2
