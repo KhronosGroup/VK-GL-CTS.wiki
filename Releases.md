@@ -16,6 +16,12 @@ git checkout vulkan-cts-<release>
 
 ## Latest release
 
+### vulkan-cts-1.0.0.3
+This release includes several fixes for issues uncovered by running
+the tests using validation layers. See full [change log](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.0.2...vulkan-cts-1.0.0.3) for details.
+
+## Previous releases
+
 ### vulkan-cts-1.0.0.2
 
  * Vulkan CTS is now licensed under Apache 2 license.
@@ -25,8 +31,6 @@ git checkout vulkan-cts-<release>
  * Various test code bug fixes.
 
 See full [change log](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.0.1...vulkan-cts-1.0.0.2) for more details.
-
-## Previous releases
 
 ### vulkan-cts-1.0.0.1
 This release addresses various test issues. See full [change log](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.0.0...vulkan-cts-1.0.0.1) for details.
