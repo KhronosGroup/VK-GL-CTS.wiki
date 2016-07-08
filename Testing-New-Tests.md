@@ -6,6 +6,6 @@ Vulkan CTS tests must not violate API usage rules, as that would result in undef
 
 Vulkan CTS framework provides command-line option for enabling validation layers. Layers must be installed on the system first, for example by downloading and installing [LunarG SDK](https://lunarg.com/vulkan-sdk/).
 
-To start tests with validation enabled, use `--deqp-validation=enable` command line option. When validation is enabled, **default** instance and device (`vkt::Context::getDevice()` etc.) is created with validation layers enabled, and debug callback is registered to store any messages.
+To start tests with validation enabled, use `--deqp-validation=enable` command line option. When validation is enabled, **default** instance and device (`vkt::Context::getDevice()` etc.) are created with validation layers enabled, and debug callback is registered to store any messages.
 
 If any errors are found, they will be included at the end of the test case log, and test result will be set to `InternalError`.
