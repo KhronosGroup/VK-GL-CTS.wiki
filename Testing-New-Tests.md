@@ -12,6 +12,6 @@ If any errors are found, they will be included at the end of the test case log, 
 
 ## SPIR-V Validation
 
-`vk-build-programs` provides a command line option `--validate-spv` that runs all SPIR-V binaries through SPIR-V validator. To validate SPIR-V binaries in a specific test group, run:
+`vk-build-programs` provides a command line option `--validate-spv` (or just `-v`) that runs all SPIR-V binaries through SPIR-V validator. To validate SPIR-V binaries in a specific test group, run:
 
     ./vk-build-programs --validate-spv -n dEQP-VK.pipeline.cache.*
