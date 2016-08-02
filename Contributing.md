@@ -37,3 +37,9 @@ To update one commit pull request, you can do:
     git push --force origin <merge request branch>
 
 `--amend` flag modifies topmost commit instead of creating a new one.
+
+### Testing
+
+See [Testing New Tests](Testing-New-Tests) for documentation how any new test code should be tested.
+
+In addition, dEQP has self-test module under `modules/internal`. Any framework changes should be tested by running internal tests. For any new framework features appropriate tests should be added as well.
