@@ -2,11 +2,11 @@ See [Adding Tests](Adding-Tests) page for technical details on how to implement 
 
 ## Branches
 
-Vulkan CTS repository has currently two main branches: `vulkan-cts-1.0` (default) and `vulkan-cts-1.0-dev`.
+Vulkan CTS repository has currently two main branches: `vulkan-cts-1.0.0` (default) and `vulkan-cts-1.0-dev`.
 
-### vulkan-cts-1.0
+### vulkan-cts-1.0.0
 
-This is the release branch for Vulkan 1.0 CTS. Only bugfixes are accepted in this branch.
+This is the release branch for Vulkan 1.0.0 CTS. Only bugfixes are accepted in this branch.
 
 ### vulkan-cts-1.0-dev
 
