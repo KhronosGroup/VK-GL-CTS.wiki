@@ -22,6 +22,8 @@ the tests using validation layers. See full [change log](/KhronosGroup/Vulkan-CT
 
 ## Previous releases
 
+**NOTE:** Release 1.0.0.3 and older are expected to not pass on drivers that implement specification version 1.0.21 or later due to a spec change affecting `vkGetPhysicalDeviceImageFormatProperties`.
+
 ### vulkan-cts-1.0.0.2
 
  * Vulkan CTS is now licensed under Apache 2 license.
