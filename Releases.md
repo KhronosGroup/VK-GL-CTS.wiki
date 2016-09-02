@@ -16,13 +16,50 @@ git checkout vulkan-cts-<release>
 
 ## Latest release
 
-### vulkan-cts-1.0.0.3
-This release includes several fixes for issues uncovered by running
-the tests using validation layers. See full [change log](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.0.2...vulkan-cts-1.0.0.3) for details.
+### vulkan-cts-1.0.1.0
+
+First major Vulkan CTS update since the initial 1.0.0.0 release.
+This release adds 27649 new tests in total, covering following areas:
+
+ * Image copies and blits
+ * Pipeline cache
+ * Synchronization primitives
+ * Sparse resources
+ * Tessellation
+ * SPIR-V specialization constants
+ * More SPIR-V opcodes
+   * Atomics for buffers and images
+   * Texture lookup and query instructions
+   * Shader derivatives
+ * Fixed-function primitive processing
+   * Rasterization
+   * Clipping
+   * Culling
+   * Early fragment tests
+   * Interpolation
+   * Multisampling
+   * WSI extensions
 
 ## Previous releases
 
 **NOTE:** Release 1.0.0.3 and older are expected to not pass on drivers that implement specification version 1.0.21 or later due to a spec change affecting `vkGetPhysicalDeviceImageFormatProperties`.
+
+### vulkan-cts-1.0.0.4
+
+Bug fixes:
+
+ * Changes to image format properties query tests
+   * Updated to reflect latest spec language on allowed sample counts
+   * Fixed TRANSIENT usage flag handling
+ * Updated glslang
+   * Fixes RelaxedPrecision decoration issues in few tests
+ * Updated command line for generating git log for CTS submission package
+
+See full [change log](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.0.3...vulkan-cts-1.0.0.4) for details.
+
+### vulkan-cts-1.0.0.3
+This release includes several fixes for issues uncovered by running
+the tests using validation layers. See full [change log](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.0.2...vulkan-cts-1.0.0.3) for details.
 
 ### vulkan-cts-1.0.0.2
 
