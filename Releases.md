@@ -16,6 +16,33 @@ git checkout vulkan-cts-<release>
 
 ## Latest release
 
+### vulkan-cts-1.0.1.1
+
+New tests and improvements:
+
+ * Validate KHR extensions reported by the driver
+ * Added xcb and xlib platform support for Vulkan
+
+Bug fixes:
+
+ * Remove use of alloc recorder from descriptor_pool.repeated_reset
+ * Fix alignment issues in uploading image data in ShaderExecutor
+ * blit_image: compute validation threshold based on I/O formats
+ * Fix VK_IMAGE_USAGE_TRANSIENT_ATTACHMENT_BIT handling in query tests
+ * Do not require TRANSIENT usage support without other RT usages
+ * Fix incorrect limits in device properties test
+ * Fix clip_volume test drawing points
+ * Remove invalid precision qualifier usage
+ * Do not use pointer value after deleting it
+ * Fix barrier stage masks in synchronization tests
+ * Fix required sample counts per spec issue 478
+
+See full [change log](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.1.0...vulkan-cts-1.0.1.1) for details.
+
+## Previous releases
+
+**NOTE:** Release 1.0.0.3 and older are expected to not pass on drivers that implement specification version 1.0.21 or later due to a spec change affecting `vkGetPhysicalDeviceImageFormatProperties`.
+
 ### vulkan-cts-1.0.1.0
 
 First major Vulkan CTS update since the initial 1.0.0.0 release.
@@ -39,10 +66,6 @@ This release adds 27649 new tests in total, covering following areas:
    * Interpolation
    * Multisampling
    * WSI extensions
-
-## Previous releases
-
-**NOTE:** Release 1.0.0.3 and older are expected to not pass on drivers that implement specification version 1.0.21 or later due to a spec change affecting `vkGetPhysicalDeviceImageFormatProperties`.
 
 ### vulkan-cts-1.0.0.4
 
