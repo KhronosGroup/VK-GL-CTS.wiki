@@ -6,7 +6,7 @@ Official releases are listed at the [Releases](Releases) page.
 
 ## Getting started
 
-Please see [Vulkan CTS README](/KhronosGroup/Vulkan-CTS/blob/vulkan-cts-1.0/external/vulkancts/README.md) for instructions on how to build and run the test suite.
+Please see [Vulkan CTS README](/KhronosGroup/Vulkan-CTS/blob/vulkan-cts-1.0-dev/external/vulkancts/README.md) for instructions on how to build and run the test suite.
 
 ## Contributing
 
