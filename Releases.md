@@ -16,6 +16,35 @@ git checkout vulkan-cts-<release>
 
 ## Latest release
 
+### vulkan-cts-1.0.1.2
+
+Fixes:
+
+ * dEQP-VK.api.image_clearing: Use the correct aspects for depth/stencil attachments
+ * copy_and_blit.blit_image: loosen threshold of float/float blits
+ * copy_and_blit.blit_image: fix threshold computation
+ * Remove tess/geom tests relying on default PointSize
+ * Relax precision in OpTextureQueryLod tests
+ * Fix OpVariable position in OpInBoundsAccessChain tests.
+ * Update glslang (use SampledImage with OpImageQueryLod)
+ * Use tex lookup verifier in ImageSamplingInstance
+ * COUNT_1_BIT is required min for sampledImageIntegerSampleCounts
+ * Bugfix: use SPARSE_BINDING flag in sparse_resources test
+ * dEQP-VK.sparse_resources.shader_intrinsics: OpCompositeExtract needs value id
+ * dEQP-VK.sparse_resources.shader_intrinsics*gather: fix possible of-by-one errors
+ * dEQP-VK.compute: Fix layout of storage image descriptor
+ * Bugfix: use normalized coords in glsl sampler tests
+
+Other:
+
+ * Remove XML mustpass lists
+
+[Full change log from 1.0.1.1](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.1.1...vulkan-cts-1.0.1.2)
+
+## Previous releases
+
+**NOTE:** Release 1.0.0.3 and older are expected to not pass on drivers that implement specification version 1.0.21 or later due to a spec change affecting `vkGetPhysicalDeviceImageFormatProperties`.
+
 ### vulkan-cts-1.0.1.1
 
 New tests and improvements:
@@ -38,10 +67,6 @@ Bug fixes:
  * Fix required sample counts per spec issue 478
 
 See full [change log](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.1.0...vulkan-cts-1.0.1.1) for details.
-
-## Previous releases
-
-**NOTE:** Release 1.0.0.3 and older are expected to not pass on drivers that implement specification version 1.0.21 or later due to a spec change affecting `vkGetPhysicalDeviceImageFormatProperties`.
 
 ### vulkan-cts-1.0.1.0
 
