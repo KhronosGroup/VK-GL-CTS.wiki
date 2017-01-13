@@ -163,7 +163,7 @@ Each text block should have the form:
 	OS:                 <string-value>
 
 The meanings of the fields are the same as in the Statement of Conformance
-([see above](https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/openglcts/README.md#1-statement-of-conformance)).
+([see above](#1-statement-of-conformance)).
 
 Note that to be claimed as a Conformant Product under a submission, a
 Product's CPU must be sufficiently similar to the CPU of
@@ -184,8 +184,7 @@ Display parameters for a Conformant Product are not required to be the same as
 those of the Conformant Implementation described in the Statement of Conformance.
 
 New Conformant Products may be added to the Conformant Products List of
-a previous submission using the Submission Update process
-([see below](#submission-update-package)).
+a previous submission using the [Submission Update](Submission-Update-Package) process.
 
 #### 3) Result Logs
 
