@@ -14,7 +14,7 @@ If you are contributing new tests or other imprvomenets, they must always target
 
 dEQP is written in "traditional" C++ 98/03. Use of C++11 or newer is not *currently* allowed.
 
-dEQP coding conventions are described in [framework/delibs/coding_guidelines/de-coding-guidelines.html](/KhronosGroup/Vulkan-CTS/blob/vulkan-cts-1.0-dev/framework/delibs/coding_guidelines/de-coding-guidelines.html)
+dEQP coding conventions are described in [framework/delibs/coding_guidelines/de-coding-guidelines.html](/KhronosGroup/VK-GL-CTS/blob/master/framework/delibs/coding_guidelines/de-coding-guidelines.html)
 
 See code under `framework/delibs/decpp` for more examples on desired style.
 
