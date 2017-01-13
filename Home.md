@@ -14,3 +14,8 @@ Instructions for building and running conformance tests are API-specific. Please
 ## Contributing
 
 Please see the [Contributing](Contributing) page for details on how to file issues and provide pull requests.
+
+## OpenGL and OpenGL ES Conformance Submission
+
+Please see the [Creating a OpenGL (ES) Submission Package page](Creating-a-submission-package) for details on how to create and submit a conformance package.
+
