@@ -17,5 +17,5 @@ Please see the [Contributing](Contributing) page for details on how to file issu
 
 ## OpenGL and OpenGL ES Conformance Submission
 
-Please see the [Creating a OpenGL (ES) Submission Package page](Creating-a-submission-package) for details on how to create and submit a conformance package.
+Please see the [Creating a OpenGL (ES) Submission Package page](Creating-a-OpenGL-(ES)-Submission-Package) for details on how to create and submit a conformance package.
 
