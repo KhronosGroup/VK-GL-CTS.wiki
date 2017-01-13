@@ -1,8 +1,18 @@
 NOTE: For coding conventions see [Contributing](contributing) page.
 
+## Test group and test case naming
+ * Use lowercase_with_underscores style
+  * Uppercase letters and dash are very rarely used but not entirely banned
+ * Try to limit test case/group names to <80 chars and total paths (dEQP-VK.your_group.your_case) to <200 chars
+  * Not currently strictly enforced
+ * Try to not have more than a hundred or so direct children (child groups or cases) per group
+  * Again, not strictly enforced, but often helps to guide towards more understandable hierarchy
+
+## Vulkan tests
+
 Vulkan test module containing all test code can be found under `external/vulkancts/modules/vulkan`.
 
-## Simple tests
+### Simple tests
 
 See [external/vulkancts/modules/vulkan/api/vktApiSmokeTests.cpp](/KhronosGroup/Vulkan-CTS/blob/vulkan-cts-1.0-dev/external/vulkancts/modules/vulkan/api/vktApiSmokeTests.cpp) for example test code.
 
@@ -38,7 +48,7 @@ void populateRootGroup (tcu::TestCaseGroup* rootGroup)
 }
 ```
 
-## Test Context
+### Test Context
 
 Test cases can access various utilities and resources through `vkt::Context` (see [external/vulkancts/modules/vulkan/vktTestCase.hpp](/KhronosGroup/Vulkan-CTS/blob/vulkan-cts-1.0-dev/external/vulkancts/modules/vulkan/vktTestCase.hpp)) provided to them. The most commonly used utilities are:
 
@@ -46,10 +56,3 @@ Test cases can access various utilities and resources through `vkt::Context` (se
  * `context.getDevice()`: Default `VkDevice`
  * `context.getDeviceInterface()`: Default `vk::DeviceInterface` providing access to device-level Vulkan API entry points.
 
-## Test group and test case naming
- * Use lowercase_with_underscores style
-  * Uppercase letters and dash are very rarely used but not entirely banned
- * Try to limit test case/group names to <80 chars and total paths (dEQP-VK.your_group.your_case) to <200 chars
-  * Not currently strictly enforced
- * Try to not have more than a hundred or so direct children (child groups or cases) per group
-  * Again, not strictly enforced, but often helps to guide towards more understandable hierarchy
