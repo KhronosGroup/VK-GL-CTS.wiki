@@ -1,11 +1,18 @@
-Vulkan CTS releases are git tags of form `vulkan-cts-<API major>.<API minor>.<CTS major>.<CTS minor>` where `<API major>` and `<API minor>` match Vulkan API version, and `<CTS major>.<CTS minor>` is the CTS version.
+VK-GL-CTS releases are git tags of form `<CTS name>-<API major>.<API minor>.<CTS major>.<CTS minor>` where `<API major>` and `<API minor>` match target API version, and `<CTS major>.<CTS minor>` is the CTS version.
 
-All available tags are listed [here](/KhronosGroup/Vulkan-CTS/releases).
+`<CTS name>` prefixes are as follows:
+ * Vulkan CTS: `vulkan-cts`
+ * OpenGL CTS: `opengl-cts-gl`
+ * OpenGL ES CTS: `opengl-cts-es`
+
+For example, `vulkan-cts-1.0.2.1` is first bug-fix release (1) of third (2) major Vulkan CTS release for Vulkan API 1.0.
+
+All available tags are listed [here](/KhronosGroup/VK-GL-CTS/releases).
 
 To clone the repository and check out a specific release, run:
 
 ```
-git clone https://github.com/KhronosGroup/Vulkan-CTS.git -b vulkan-cts-<release>
+git clone https://github.com/KhronosGroup/VK-GL-CTS.git -b vulkan-cts-<release>
 ```
 
 If you have existing clone of the repository you can check out specific release with:
@@ -13,6 +20,8 @@ If you have existing clone of the repository you can check out specific release 
 ```
 git checkout vulkan-cts-<release>
 ```
+
+# Vulkan CTS
 
 ## Latest release
 
