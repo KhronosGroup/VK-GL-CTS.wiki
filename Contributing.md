@@ -2,19 +2,13 @@ See [Adding Tests](Adding-Tests) page for technical details on how to implement 
 
 ## Branches
 
-Vulkan CTS repository has currently three main branches: `vulkan-cts-1.0.1` (default, latest release branch), `vulkan-cts-1.0.0` (1.0.0.x release branch), and `vulkan-cts-1.0-dev`.
+In addition to `master` branch, VK-GL-CTS repository hosts several API-specific release branches. They follow the convention of `<CTS name>.<API major>.<API minor>.<CTS major>` where `<CTS name>` is one of:
 
-### vulkan-cts-1.0.1
+ * Vulkan CTS: `vulkan-cts`
+ * OpenGL CTS: `opengl-cts-gl`
+ * OpenGL ES CTS: `opengl-cts-es`
 
-This is the release branch for Vulkan CTS 1.0.1.x. Only bugfixes are accepted in this branch.
-
-### vulkan-cts-1.0.0
-
-Release branch for Vulkan CTS 1.0.0.x.
-
-### vulkan-cts-1.0-dev
-
-This branch contains latest in-development version of Vulkan CTS. It is kept up-to-date with upstream dEQP project as well. All new tests and framework improvements are made in this branch.
+If you are contributing new tests or other imprvomenets, they must always target `master` branch. Bug fixes on the other hand must be targeted to the earliest release branch where the bug occurs.
 
 ## Coding Conventions
 
