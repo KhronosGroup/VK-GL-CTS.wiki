@@ -19,3 +19,5 @@ Please see the [Contributing](Contributing) page for details on how to file issu
 
 Please see the [Creating a OpenGL (ES) Submission Package page](Creating-a-OpenGL-(ES)-Submission-Package) for details on how to create and submit a conformance package.
 
+Only products that fulfil the [Passing Criteria](OpenGL-(ES)-Conformance-Submission-Passing-Criteria) are considered as **Conformant**
+
