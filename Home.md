@@ -6,7 +6,7 @@ Official releases are listed at the [Releases](Releases) page.
 
 ## Getting started
 
-For instructions on how to build and run tests, please see:
+Instructions for building and running conformance tests are API-specific. Please see following documents in the repository:
 
  * Vulkan CTS: [external/vulkancts/README.md](/KhronosGroup/Vulkan-CTS/blob/vulkan-cts-1.0-dev/external/vulkancts/README.md)
  * OpenGL CTS: [external/openglcts/README.md](/KhronosGroup/Vulkan-CTS/blob/opengl-cts-dev/external/openglcts/README.md)
