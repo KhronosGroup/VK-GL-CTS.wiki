@@ -55,7 +55,7 @@ The essential steps are:
 
 ### Running the CTS
 This section provides a short summary on how to launch a conformance run. For
- detailed instructions refer to [Runnnig the tests](https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/openglcts/README.md#running-the-tests).
+ detailed instructions refer to [Running the tests](https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/openglcts/README.md#running-the-tests).
 
 - **Linux**
 ```
