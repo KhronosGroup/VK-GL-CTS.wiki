@@ -30,25 +30,34 @@ The essential steps are:
 ```
 	python external/fetch_kc_cts.py
 ```
-- Build the conformance tests by running
-  for **Linux/Windows**:
+- Build the conformance tests for **Linux/Windows**:
 ```
 	cmake <path to openglcts> -DDEQP_TARGET=<platform target> -DGLCTS_GTF_TARGET=<GTF target> -G"<Generator Name>"
 	cmake --build .
 ```
-   The binaries and data files will be placed to
+Available values for `GLCTS_GTF_TARGET` are `gles2`, `gles3`, `gles31`, `gles32`, and `gl`.
+The default value is `gles32`.
+
+The binaries and data files will be placed to
 ```
 	<builddir>/external/openglcts/modules
 ```
-  for **Android**:
+- Build the conformance tests for **Android**:
 ```
 	python external/openglcts/scripts/build_android.py
 ```
-   Run one of the following commands to install the binary on your device
+The script sets `GLCTS_GTF_TARGET` to `gles32` by default.
+A different `GLCTS_GTF_TARGET`can be selected by supplying `--glcts-gtf-target`, e.g.:
+```
+       python external/openglcts/scripts/build_android.py --glcts-gtf-target=gles31
+```
+Available values for `--glcts-gtf-target` are `gles32`, `gles31`, `gles3` and `gles2`.
+
+Run one of the following commands to install the binary on your device
 ```
 	python android/scripts/install.py
 ```
-   or
+or
 ```
 	adb install --abi <ABI name> android/openglcts/bin/dEQP-debug.apk /data/local/tmp/dEQP-debug.apk
 ```
@@ -67,10 +76,15 @@ This section provides a short summary on how to launch a conformance run. For
 	cts-runner.exe --type=<submission type>
 ```
 
+Available `<submission type>` are `es2`, `es3`, `es31`, `es32`, `gl30`, `gl31`, `gl32`, `gl33`, `gl40`, `gl41`, `gl42`, `gl43`, `gl44`, and `gl45`.
+
 - **Android**
 ```
 	am start -n org.khronos.gl_cts/org.khronos.cts.<Submission Activity Type> -e logdir "/sdcard/logs"
 ```
+
+Available `<Submission Activity Type>` are `ES32Activity`, `ES31Activity`, `ES3Activity`, and `ES2Activity`.
+
 
 **NOTE**: A valid GLES 3.2 submission is sufficient to prove GLES 3.1 ,
 GLES 3.0 and GLES 2.0 conformance; it is not necessary to make separate
