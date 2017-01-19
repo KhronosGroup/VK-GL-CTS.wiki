@@ -233,16 +233,6 @@ as part of the submission package. This can be done by running:
 **NOTE**: When cherry-picking patches on top of release tag, please use
 `git cherry-pick -x` to include original commit hash in the commit message.
 
-#### 5) Explanation of Changes
-
-Explanation of Changes: A text file named `README-<adopter>` summarizing any
-changes you made beyond the make system and the files listed above under
-[Porting](https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/openglcts/README.md#porting). Your summary should explain which files you changed,
-the nature of the changes, and why it was necessary to change them. If you are
-applying for a waiver for any change you made, include a reference to the bug
-report containing the waiver request. [Fully-qualified links](https://en.wikipedia.org/wiki/Fully_qualified_domain_name)
-to bug reports are highly recommended.
-
 Absence of any of these files (except the optional `PRODUCTS-<adopter>` file)
 from the package will invalidate the submission. Presence of extraneous files
 will invalidate a submission.
