@@ -8,7 +8,7 @@ In addition to `master` branch, VK-GL-CTS repository hosts several API-specific 
  * OpenGL CTS: `opengl-cts-gl`
  * OpenGL ES CTS: `opengl-cts-es`
 
-If you are contributing new tests or other imprvomenets, they must always target `master` branch. Bug fixes on the other hand must be targeted to the earliest release branch where the bug occurs.
+If you are contributing new tests or other improvements, they must always target `master` branch. Bug fixes on the other hand must be targeted to the earliest release branch where the bug occurs.
 
 ## Coding Conventions
 
@@ -20,7 +20,7 @@ See code under `framework/delibs/decpp` for more examples on desired style.
 
 ## Pull Requests
 
-Pull requests for new tests or features should target `vulkan-cts-1.0-dev`, and bugfixes `vulkan-cts-1.0`.
+Pull requests for new tests or features should target `master`, and bug fixes should target the release branch where the bug was first introduced in (for example `vulkan-cts-1.0.1` for a bug in test that was added in Vulkan CTS 1.0.1).
 
 ### History
 
