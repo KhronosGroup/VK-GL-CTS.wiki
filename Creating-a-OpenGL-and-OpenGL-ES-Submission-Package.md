@@ -4,19 +4,19 @@ Creating a Submission Package
 ### Obtaining the sources
 
 The CTS releases are git tags of form
-	`opengl-cts-<API>-<API major>.<API minor>.<CTS major>.<CTS minor>`
+	`<API prefix>-<API major>.<API minor>.<CTS major>.<CTS minor>`
 where
-- `<API>` is either `es` for OpenGL ES releases or `gl` for OpenGL releases;
+- `<API prefix>` is either `opengl-es-cts` for OpenGL ES releases or `opengl-cts` for OpenGL releases;
 - `<API major>` and `<API minor>` match OpenGL (ES) API version;
 - `<CTS major>.<CTS minor>` is the CTS version.
 
 To clone the repository and check out a specific release, run:
 
-	git clone https://github.com/KhronosGroup/VK-GL-CTS.git -b opengl-cts-<release>
+	git clone https://github.com/KhronosGroup/VK-GL-CTS.git -b <release>
 
 If you have existing clone of the repository you can check out specific release with:
 
-	git checkout opengl-cts-<release>
+	git checkout <release>
 
 ### Building and installing the CTS
 
