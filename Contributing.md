@@ -5,8 +5,8 @@ See [Adding Tests](Adding-Tests) page for technical details on how to implement 
 In addition to `master` branch, VK-GL-CTS repository hosts several API-specific release branches. They follow the convention of `<CTS name>.<API major>.<API minor>.<CTS major>` where `<CTS name>` is one of:
 
  * Vulkan CTS: `vulkan-cts`
- * OpenGL CTS: `opengl-cts-gl`
- * OpenGL ES CTS: `opengl-cts-es`
+ * OpenGL CTS: `opengl-cts`
+ * OpenGL ES CTS: `opengl-es-cts`
 
 If you are contributing new tests or other improvements, they must always target `master` branch. Bug fixes on the other hand must be targeted to the earliest release branch where the bug occurs.
 
