@@ -12,13 +12,13 @@ All available tags are listed [here](/KhronosGroup/VK-GL-CTS/releases).
 To clone the repository and check out a specific release, run:
 
 ```
-git clone https://github.com/KhronosGroup/VK-GL-CTS.git -b vulkan-cts-<release>
+git clone https://github.com/KhronosGroup/VK-GL-CTS.git -b <release tag>
 ```
 
 If you have existing clone of the repository you can check out specific release with:
 
 ```
-git checkout vulkan-cts-<release>
+git checkout <release tag>
 ```
 
 # Vulkan CTS
