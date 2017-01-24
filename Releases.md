@@ -2,8 +2,8 @@ VK-GL-CTS releases are git tags of form `<CTS name>-<API major>.<API minor>.<CTS
 
 `<CTS name>` prefixes are as follows:
  * Vulkan CTS: `vulkan-cts`
- * OpenGL CTS: `opengl-cts-gl`
- * OpenGL ES CTS: `opengl-cts-es`
+ * OpenGL CTS: `opengl-cts`
+ * OpenGL ES CTS: `opengl-es-cts`
 
 For example, `vulkan-cts-1.0.2.1` is first bug-fix release (1) of third (2) major Vulkan CTS release for Vulkan API 1.0.
 
@@ -24,6 +24,51 @@ git checkout vulkan-cts-<release>
 # Vulkan CTS
 
 ## Latest release
+
+
+### vulkan-cts-1.0.2.0
+
+Second major Vulkan 1.0 CTS update. This release adds over 60 new test
+sets that contain ~27k unique test cases in total.
+
+Three new KHR extensions are covered by this release:
+
+ * VK_KHR_get_physical_device_properties2
+ * VK_KHR_shader_draw_parameters
+ * VK_KHR_maintenance1
+
+Other new tests include:
+
+ * Sample shading
+ * Multisampled images
+   * Image load/store
+   * Resolve blits
+ * Extended image tests
+   * Image filtering
+   * Image copies
+   * Image blits
+   * More image combinations (NPOT sizes etc.)
+ * Extended vertex attribute setup tests
+ * Extended shader built-in variable tests
+ * Improved pipeline barrier tests
+   * More shader stages and commands
+ * Scissoring
+ * Sparse resources
+ * Improved draw command tests
+   * Instanced draws
+   * VertexIndex with indexed indirect draws
+ * Input attachments
+ * Dynamic indexing of push constants
+ * User clip planes
+ * Geometry shaders
+ * Extended multi-queue tests
+   * "Unusual" queue types
+ * Various API corner-cases
+
+## Previous releases
+
+**NOTE:** Release 1.0.0.3 and older are expected to not pass on drivers that implement specification version 1.0.21 or later due to a spec change affecting `vkGetPhysicalDeviceImageFormatProperties`.
+
 
 ### vulkan-cts-1.0.1.2
 
@@ -49,10 +94,6 @@ Other:
  * Remove XML mustpass lists
 
 [Full change log from 1.0.1.1](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.1.1...vulkan-cts-1.0.1.2)
-
-## Previous releases
-
-**NOTE:** Release 1.0.0.3 and older are expected to not pass on drivers that implement specification version 1.0.21 or later due to a spec change affecting `vkGetPhysicalDeviceImageFormatProperties`.
 
 ### vulkan-cts-1.0.1.1
 
