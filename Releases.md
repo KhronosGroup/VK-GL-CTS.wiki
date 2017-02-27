@@ -44,6 +44,8 @@ Bug fixes:
  * Fix uint precision issue in pipeline barrier tests
  * Update SPIR-V tools to ab03b87
 
+[Full change log from 1.0.2.0](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.2.0...vulkan-cts-1.0.2.1)
+
 ## Previous releases
 
 **NOTE:** Release 1.0.0.3 and older are expected to not pass on drivers that implement specification version 1.0.21 or later due to a spec change affecting `vkGetPhysicalDeviceImageFormatProperties`.
