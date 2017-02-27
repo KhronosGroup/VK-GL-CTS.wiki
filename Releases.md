@@ -25,6 +25,28 @@ git checkout <release tag>
 
 ## Latest release
 
+### vulkan-cts-1.0.2.1
+
+New tests:
+
+ * VK_KHR_push_descriptor
+ * VK_KHR_descriptor_update_template
+
+Bug fixes:
+
+ * Write gl_PointSize value when it is undefined
+ * dEQP-VK.info.*image_format_properties2* VkImageUsageFlags fix
+ * Fix memory management, image layout issues in uploadImageSparse()
+ * Do not require unsupported sparse images in image_format_properties test
+ * Fix dEQP-VK.api.info.get_physical_device_properties2.properties
+ * Fix XCB window dimensions setter
+ * Fix issues in Vulkan PointCoord test
+ * Fix uint precision issue in pipeline barrier tests
+ * Update SPIR-V tools to ab03b87
+
+## Previous releases
+
+**NOTE:** Release 1.0.0.3 and older are expected to not pass on drivers that implement specification version 1.0.21 or later due to a spec change affecting `vkGetPhysicalDeviceImageFormatProperties`.
 
 ### vulkan-cts-1.0.2.0
 
@@ -64,11 +86,6 @@ Other new tests include:
  * Extended multi-queue tests
    * "Unusual" queue types
  * Various API corner-cases
-
-## Previous releases
-
-**NOTE:** Release 1.0.0.3 and older are expected to not pass on drivers that implement specification version 1.0.21 or later due to a spec change affecting `vkGetPhysicalDeviceImageFormatProperties`.
-
 
 ### vulkan-cts-1.0.1.2
 
