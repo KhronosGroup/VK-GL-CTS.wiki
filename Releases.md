@@ -25,26 +25,37 @@ git checkout <release tag>
 
 ## Latest release
 
-### vulkan-cts-1.0.2.1
+### vulkan-cts-1.0.2.2
 
 New tests:
 
- * VK_KHR_push_descriptor
- * VK_KHR_descriptor_update_template
+ * Add tests for VK_KHR_incremental_present
+ * Add tests for VK_GOOGLE_display_timing
+ * Handle VK_EXT_swapchain_colorspace in swapchain tests
 
-Bug fixes:
+Fixes:
 
- * Write gl_PointSize value when it is undefined
- * dEQP-VK.info.*image_format_properties2* VkImageUsageFlags fix
- * Fix memory management, image layout issues in uploadImageSparse()
- * Do not require unsupported sparse images in image_format_properties test
- * Fix dEQP-VK.api.info.get_physical_device_properties2.properties
- * Fix XCB window dimensions setter
- * Fix issues in Vulkan PointCoord test
- * Fix uint precision issue in pipeline barrier tests
- * Update SPIR-V tools to ab03b87
+ * Imgtec Waiver for SNORM linear filtering
+ * Check DynamicIndexing in pipeline.image count tests
+ * Add missing barrier in synchronization tests
+ * Fix invalid SPIR-V in dEQP-VK.sparse_resources
+ * Add missing flushes for basic draws
+ * Add missing flushes for indirect draws
+ * Fix precision mismatch issues in dEQP-VK.glsl
+ * Fix validation errors in dEQP-VK.tessellation
+ * Fix precision mismatch in dEQP-VK.binding_model
+ * Fix depth stencil aspect flag in render pass input tests
+ * Fix image layout in dEQP-VK.image
+ * Fix validation errors in dEQP-VK.geometry
+ * Fix issues in pipeline.timestamp.transfer_tests
+ * Refactor vktShaderExecutor
+ * Improve precision handling in texture.explicit_lod
+ * Fix a compilation error on GCC 5.4
+ * Fix a compilation error on MSVC12
+ * Fix bug in reallocation callback validation
+ * Fix input attachment layout in renderpass tests
 
-[Full change log from 1.0.2.0](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.2.0...vulkan-cts-1.0.2.1)
+[Full change log from 1.0.2.1](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.2.1...vulkan-cts-1.0.2.2)
 
 ## Previous releases
 
