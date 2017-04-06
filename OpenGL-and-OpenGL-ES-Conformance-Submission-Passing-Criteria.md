@@ -3,7 +3,7 @@ Passing Criteria
 A submission is considered passing if the following statements are true:
 
 1. The submission package contains exactly the files described above under
-[Creating a Submission Package](Creating-a-OpenGL-(ES)-Submission-Package), optionally
+[Creating a Submission Package](Creating-a-OpenGL-and-OpenGL-ES-Submission-Package), optionally
 including a Conformant Products List, all correctly named and formatted.
 2. The `git log` and `git status` files included with the submission show no
 changes other than those explicitly allowed under [Porting](https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/openglcts/README.md#porting), above;
