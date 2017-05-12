@@ -25,37 +25,31 @@ git checkout <release tag>
 
 ## Latest release
 
-### vulkan-cts-1.0.2.2
+### vulkan-cts-1.0.2.3
 
 New tests:
 
- * Add tests for VK_KHR_incremental_present
- * Add tests for VK_GOOGLE_display_timing
- * Handle VK_EXT_swapchain_colorspace in swapchain tests
+* Add tests for VK_KHR_shared_presentable_image
+* Add tests for VK_KHR_get_surface_capabilities2
 
 Fixes:
 
- * Imgtec Waiver for SNORM linear filtering
- * Check DynamicIndexing in pipeline.image count tests
- * Add missing barrier in synchronization tests
- * Fix invalid SPIR-V in dEQP-VK.sparse_resources
- * Add missing flushes for basic draws
- * Add missing flushes for indirect draws
- * Fix precision mismatch issues in dEQP-VK.glsl
- * Fix validation errors in dEQP-VK.tessellation
- * Fix precision mismatch in dEQP-VK.binding_model
- * Fix depth stencil aspect flag in render pass input tests
- * Fix image layout in dEQP-VK.image
- * Fix validation errors in dEQP-VK.geometry
- * Fix issues in pipeline.timestamp.transfer_tests
- * Refactor vktShaderExecutor
- * Improve precision handling in texture.explicit_lod
- * Fix a compilation error on GCC 5.4
- * Fix a compilation error on MSVC12
- * Fix bug in reallocation callback validation
- * Fix input attachment layout in renderpass tests
+* makeFramebufferWithoutAttachments creates invalid framebuffer
+* Fix typo in dE-IT.build_info.de_endianness_consistent name
+* Fix - uniform buffer incorrectly dereferenced
+* Use vkGetInstanceProcAddr(NULL) to load platform funcs
+* Imgtec Waiver for texture_gather*cube*depth32f*
+* Add VK_KHR_incremental_present to the list of allowed device extensions
+* Use -std=c++03 with GCC and clang
+* Fix GCC 6.3 warnings in vulkan-cts-1.0.2
+* Improve check_build_sanity.py
+* Relax image verification in anisotropic filtering tests
+* Respect maxColorAttachments in image tests
+* Fix SPIR-V generation in dEQP-VK.spirv_assembly
+* Fix - depth/stencil images mandatory only for VK_IMAGE_TYPE_2D
+* Add missing barrier in ssbo layout tests
 
-[Full change log from 1.0.2.1](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.2.1...vulkan-cts-1.0.2.2)
+[Full change log from 1.0.2.2](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.2.2...vulkan-cts-1.0.2.3)
 
 ## Previous releases
 
