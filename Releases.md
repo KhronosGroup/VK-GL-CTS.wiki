@@ -38,7 +38,7 @@ Fixes:
 * Fix typo in dE-IT.build_info.de_endianness_consistent name
 * Fix - uniform buffer incorrectly dereferenced
 * Use vkGetInstanceProcAddr(NULL) to load platform funcs
-* Imgtec Waiver for texture_gather*cube*depth32f*
+* Imgtec Waiver for texture_gather\*cube\*depth32f\*
 * Add VK_KHR_incremental_present to the list of allowed device extensions
 * Use -std=c++03 with GCC and clang
 * Fix GCC 6.3 warnings in vulkan-cts-1.0.2
