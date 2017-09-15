@@ -26,7 +26,8 @@ The essential steps are:
 ```
 	python external/fetch_sources.py
 ```
-- Download Khronos Confidential Conformance Test Suite by running
+- For OpenGL CTS releases, and OpenGL ES CTS releases prior to opengl-es-cts-3.2.4.0
+download Khronos Confidential Conformance Test Suite by running
 ```
 	python external/fetch_kc_cts.py
 ```
@@ -211,7 +212,11 @@ must also contain the summary log file, `cts-run-summary.xml`.
 
 The CTS build must always be done from clean git repository that doesn't have
 any uncommitted changes. Thus it is necessary to run and capture output of
-`git status` and `git log` in the root source directory and in
+`git status` and `git log` in the source directories.
+
+##### 4.1) Releases with Khronos Confidential CTS 
+For OpenGL CTS releases, and OpenGL ES CTS releases prior to opengl-es-cts-3.2.4.0 this includes the
+root source directory and in
 Khronos Confidential CTS source directory:
 
 	git status > <submission pkg dir>/git-status.txt
@@ -227,6 +232,18 @@ as part of the submission package. This can be done by running:
 	git format-patch -o <submission pkg dir> <release tag>..HEAD
 
 	cd external/kc-cts/src
+	git format-patch -o <submission pkg dir> <release tag>..HEAD
+
+##### 4.2) Releases without Khronos Confidential CTS
+For opengl-es-cts-3.2.4.0 and later OpenGL ES CTS releases this includes only the
+root source directory:
+
+	git status > <submission pkg dir>/git-status.txt
+	git log --first-parent <release tag>^..HEAD > <submission pkg dir>/git-log.txt
+
+Any changes made to CTS must be committed to the local repository, and provided
+as part of the submission package. This can be done by running:
+
 	git format-patch -o <submission pkg dir> <release tag>..HEAD
 
 
