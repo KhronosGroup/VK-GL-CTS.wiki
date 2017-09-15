@@ -25,28 +25,58 @@ git checkout <release tag>
 
 ## Latest release
 
-### vulkan-cts-1.0.2.5
+### vulkan-cts-1.0.2.6
 
 New tests:
- * Add tests for VK_KHR_relaxed_block_layouts
+ * Add tests for VK_KHR_bind_memory2
+ * Add tests for VK_KHR_maintenance2
+ * Add tests for VK_KHR_image_format_list
+ * Add tests for VK_KHR_sampler_ycbcr_conversion
 
 Fixes:
- * Select correct memory heap index for memory import
- * Fix layout transition in blitting tests
- * Add metadata bindings in sparse tests
- * Fix incorrect scale in pipeline_barrier tests
- * copies_and_blitting: fix ambiguous signed normalized 1.0 value
- * Relax threshold in cube map filtering tests
- * cross_instance sync: run without VK_KHR_get_memory_requirements2
- * Refactor synchronization test code to avoid compiler warning
- * Fix gcc 5.4 warnings
- * Add option to skip fetch external sources
- * Reduce the max number of concurrent pipeline cache objects
+ * Change required sample counts for storage images
+ * Fixup some missing/incorrect flushes and invalidates
+ * Make create_buffer test use platform limits
+ * dEQP-VK.geometry: use proper layout for sampling the image
+ * Fix flakiness in mailbox.display_timing
+ * Add more allowed 'dot' alternatives
+ * Keep buffer memory alive through BufferView creation
+ * Fix combined depth/stencil clear colors.
+ * Fixed incorrect calculation of GCD
+ * Fix layout transition for WSI tests
+ * Respect sampleRateShading availability in interpolate tests
+ * Fix regressions in synchronization tests for dedicated allocations
+ * Respect maximum workgroup count in SpvAsmInstructionTests
+ * Sparse buffer test: allocate memory in one big chunk
 
-[Full change log from 1.0.2.4](/KhronosGroup/Vulkan-CTS/compare/vulkan-cts-1.0.2.4...vulkan-cts-1.0.2.5)
+[Full change log from 1.0.2.5](/KhronosGroup/VK-GL-CTS/compare/vulkan-cts-1.0.2.5...vulkan-cts-1.0.2.6)
 
 ## Previous releases
 
-Please see [releases](/KhronosGroup/Vulkan-CTS/releases) page for full list of past releases.
+Please see [releases](/KhronosGroup/VK-GL-CTS/releases) page for full list of past releases.
 
 **NOTE:** Vulkan CTS release 1.0.0.3 and older are expected to not pass on drivers that implement Vulkan API specification version 1.0.21 or later due to a spec change affecting `vkGetPhysicalDeviceImageFormatProperties`.
+
+# OpenGL ES CTS
+
+## Latest release
+
+### opengl-es-cts-3.2.3.2
+
+Fixes:
+
+Remove dEQP-GLES31.*vertex_array.*_invalid_map tests
+Check for tessellation/geometry extensions being exposed
+Add RENDERBUFFER_VALID bit to R8, RG8 definition
+Report Android extension pack tests as not supported
+Query MAX_DRAW_BUFFERS if NV_draw_buffers is supported
+Add triangle edge guardband for Tex2D lookup diff
+Skip OOB SSBO fragment tests for ES3.1 GPUs
+Ignore A channel in EGL RGB5_A1 clear color tests
+Fix 'verification' spell in enhanced_layouts
+
+[Full change log from 3.2.3.1](/KhronosGroup/VK-GL-CTS/compare/opengl-es-cts-3.2.3.1...opengl-es-cts-3.2.3.2)
+
+## Previous releases
+
+Please see [releases](/KhronosGroup/VK-GL-CTS/releases) page for full list of past releases.
