@@ -25,8 +25,10 @@ a default (window) framebuffer supports the following configuration:
    </ol>
    Waivers for specific configurations may be granted to accommodate limitations
    in the underlying platform or implementation.
-5. Test cases included in Khronos Confidential CTS must be run and present
-in the test logs.
+5. For OpenGL CTS releases, and OpenGL ES CTS releases prior to opengl-es-cts-3.2.4.0
+test cases included in Khronos Confidential CTS must be run and present
+in the test logs. For opengl-es-cts-3.2.4.0 and later OpenGL ES CTS releases
+Khronos Confidential CTS results must not be included in the submission package.
 6. For implementations that support multiple window configurations (e.g. those
 exposed by EGL, WGL, or similar binding layer), the number of non-multisampled
 configurations identified as `CONFORMANT` by the binding layer is greater than
