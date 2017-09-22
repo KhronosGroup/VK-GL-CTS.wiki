@@ -61,21 +61,34 @@ Please see [releases](/KhronosGroup/VK-GL-CTS/releases) page for full list of pa
 
 ## Latest release
 
-### opengl-es-cts-3.2.3.2
+### opengl-es-cts-3.2.4.0
+
+New tests:
+ * Tests for EXT_texture_filter_anisotropic
+ * Tests for EXT_polygon_offset_clamp
+ * Tests for KHR_parallel_shader_compile
+ * Tests for KHR_no_error
+ * Tests for exposed extensions
+ * Tests for integer literal corner cases
+ * Tests for shader constant expression tests
+ * Tests for unsized array of atomic_uint
+ * Tests for transform feedback in separable program objects
+ * Tests for API limits
+ * Tests for cube map array support for ETC2
+
+Improvements:
+ * Remove vsnprintf from OpenGL CTS
+ * Move robustness tests to custom context package
+ * Move context flags tests to custom context package
+ * Add new package for tests with no default context
 
 Fixes:
+ * Fix uniform location use in robust_buffer_access
+ * Fix tessellation tests do not test undefined tessLevel inputs
+ * Accept compiler or link error as passing result
+ * drawCall error optional if beginXFB failed
 
-Remove dEQP-GLES31.*vertex_array.*_invalid_map tests
-Check for tessellation/geometry extensions being exposed
-Add RENDERBUFFER_VALID bit to R8, RG8 definition
-Report Android extension pack tests as not supported
-Query MAX_DRAW_BUFFERS if NV_draw_buffers is supported
-Add triangle edge guardband for Tex2D lookup diff
-Skip OOB SSBO fragment tests for ES3.1 GPUs
-Ignore A channel in EGL RGB5_A1 clear color tests
-Fix 'verification' spell in enhanced_layouts
-
-[Full change log from 3.2.3.1](/KhronosGroup/VK-GL-CTS/compare/opengl-es-cts-3.2.3.1...opengl-es-cts-3.2.3.2)
+[Full change log from 3.2.3.2](/KhronosGroup/VK-GL-CTS/compare/opengl-es-cts-3.2.3.2...opengl-es-cts-3.2.4.0)
 
 ## Previous releases
 
