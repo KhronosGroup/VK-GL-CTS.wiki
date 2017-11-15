@@ -4,6 +4,8 @@ VK-GL-CTS is a Khronos-maintained test suite for Vulkan, OpenGL, and OpenGL ES A
 
 Official releases are listed at the [Releases](Releases) page.
 
+**The Khronos Group Inc. intends to withdraw Vulkan CTS 1.0.0.x and Vulkan CTS 1.0.1.x releases on 15 May 2018. Please read [the notice](https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/vulkancts/doc/vulkan-cts-withdrawal-2017-11.txt) for details**
+
 ## Getting started
 
 Instructions for building and running conformance tests are API-specific. Please see following documents in the repository:
