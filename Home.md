@@ -1,10 +1,10 @@
+**The Khronos Group Inc. intends to withdraw Vulkan CTS 1.0.0.x and Vulkan CTS 1.0.1.x releases on 15 May 2018. Please read [the notice](https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/vulkancts/doc/vulkan-cts-withdrawal-2017-11.txt) for details**
+
 ## Introduction
 
 VK-GL-CTS is a Khronos-maintained test suite for Vulkan, OpenGL, and OpenGL ES APIs. VK-GL-CTS have been built on dEQP framework, which is part of Android Open Source Project.
 
 Official releases are listed at the [Releases](Releases) page.
-
-**The Khronos Group Inc. intends to withdraw Vulkan CTS 1.0.0.x and Vulkan CTS 1.0.1.x releases on 15 May 2018. Please read [the notice](https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/vulkancts/doc/vulkan-cts-withdrawal-2017-11.txt) for details**
 
 ## Getting started
 
