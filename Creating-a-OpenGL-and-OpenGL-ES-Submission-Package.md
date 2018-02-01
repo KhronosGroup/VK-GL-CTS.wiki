@@ -157,28 +157,17 @@ identified in the CPU name (e.g. ARMv7-NEON).
 
 #### 2) Conformant Products List
 
-Conformant Products List: Optionally, include a file named `PRODUCTS-<adopter>`
-describing any Products other than the one identified in the
-Statement of Conformance for which conformance is claimed under the current
-submission. If there are no such other Products, this file can be omitted.
-Conformant Products are products that are so similar to
-the Conformant Implementation that a separate submission is not required.
+If the submission package covers multiple products, you can list them by appending
+additional PRODUCT: lines to the conformance statement. For example:
+
+       CONFORM_VERSION:         <git tag of CTS release>
+       PRODUCT:                 Product A
+       PRODUCT:                 Product B
+
 
 Section [A8 of the Conformance Procedures Document](https://www.khronos.org/files/conformance_procedures.pdf)
 describes the similarity criteria a Product must satisfy to be included on the
 Conformant Products List of a submission. Additional information is given below.
-
-The Conformant Products List should be a text file containing a series of text
-blocks separated from each other by blank lines.
-
-Each text block should have the form:
-
-	PRODUCT:            <string-value>
-	CPU:                <string-value>
-	OS:                 <string-value>
-
-The meanings of the fields are the same as in the Statement of Conformance
-([see above](#1-statement-of-conformance)).
 
 Note that to be claimed as a Conformant Product under a submission, a
 Product's CPU must be sufficiently similar to the CPU of
@@ -194,12 +183,6 @@ the Conformant Implementation described in the Statement of Conformance,
 or must differ by at most a minor revision that does not materially affect
 the driver binary. For example, a Product using Linux 2.6.5 may be claimed if
 it is not materially different from a Conformant Implementation using Linux 2.6.3.
-
-Display parameters for a Conformant Product are not required to be the same as
-those of the Conformant Implementation described in the Statement of Conformance.
-
-New Conformant Products may be added to the Conformant Products List of
-a previous submission using the [Submission Update](Submission-Update-Package) process.
 
 #### 3) Result Logs
 
