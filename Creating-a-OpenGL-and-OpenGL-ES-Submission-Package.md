@@ -22,7 +22,7 @@ If you have existing clone of the repository you can check out specific release 
 
 Refer to [Building the tests](https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/openglcts/README.md#building-the-tests) for detailed instructions.
 The essential steps are:
-- Download zlib, libpng and other necessary sources by running
+- Download zlib, libpng glslang, spirv-headers, and spirv-tools by running
 ```
 	python external/fetch_sources.py
 ```
