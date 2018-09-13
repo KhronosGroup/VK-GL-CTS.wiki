@@ -27,7 +27,6 @@ git checkout <release tag>
 
 [Vulkan CTS 1.1.2.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.1.2.0)
 
-
 ## Previous releases
 
 Please see [releases](/KhronosGroup/VK-GL-CTS/releases) page for full list of past releases.
@@ -53,3 +52,7 @@ Please see [releases](/KhronosGroup/VK-GL-CTS/releases) page for full list of pa
 ## Previous releases
 
 Please see [releases](/KhronosGroup/VK-GL-CTS/releases) page for full list of past releases.
+
+# Withdrawn releases
+
+Please confirm that you are not using [a withdrawn release](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Withdrawn-releases)
