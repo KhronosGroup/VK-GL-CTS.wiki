@@ -47,7 +47,7 @@ Please see [releases](/KhronosGroup/VK-GL-CTS/releases) page for full list of pa
 
 ## Latest release
 
-[OpenGL CTS 4.6.0.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.0.1)
+[OpenGL CTS 4.6.0.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.0.2)
 
 ## Previous releases
 
