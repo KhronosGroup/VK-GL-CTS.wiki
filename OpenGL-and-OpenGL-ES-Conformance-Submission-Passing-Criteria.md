@@ -20,7 +20,7 @@ a default (window) framebuffer supports the following configuration:
    a 8-bit stencil buffer, and no multisample buffer;</li>
    <li>exactly a RGBA color buffer with 8 bits per channel, a 24-bit depth buffer,
    a 8-bit stencil buffer, and a multisample buffer with 4 samples;</li>
-   <li>exactly a RGB color buffer with 5 bits for the R and B channels and 6 bits
+   <li>for OpenGL ES CTS releases prior to opengl-es-cts-3.2.6.0 exactly a RGB color buffer with 5 bits for the R and B channels and 6 bits
    for the G channel, no depth buffer, no stencil buffer, and no multisample buffer.</li>
    </ol>
    Waivers for specific configurations may be granted to accommodate limitations
