@@ -37,7 +37,7 @@ Please see [releases](/KhronosGroup/VK-GL-CTS/releases) page for full list of pa
 
 ## Latest release
 
-[OpenGL ES CTS 3.2.6.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.6.0)
+[OpenGL ES CTS 3.2.6.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.6.1)
 
 ## Previous releases
 
