@@ -22,3 +22,7 @@ These releases are discontinued and are not valid for conformance submissions. T
 - [Vulkan CTS 1.1.1.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.1.1.1)
 - [Vulkan CTS 1.1.1.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.1.1.2)
 - [Vulkan CTS 1.1.1.3](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.1.1.3)
+- [Vulkan CTS 1.1.2.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.1.2.0)
+- [Vulkan CTS 1.1.2.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.1.2.1)
+- [Vulkan CTS 1.1.2.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.1.2.2)
+- [Vulkan CTS 1.1.2.3](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.1.2.3)
