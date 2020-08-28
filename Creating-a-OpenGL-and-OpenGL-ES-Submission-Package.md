@@ -77,7 +77,7 @@ This section provides a short summary on how to launch a conformance run. For
 	cts-runner.exe --type=<submission type>
 ```
 
-Available `<submission type>` are `es2`, `es3`, `es31`, `es32`, `gl30`, `gl31`, `gl32`, `gl33`, `gl40`, `gl41`, `gl42`, `gl43`, `gl44`, 'gl45', and `gl46`.
+Available `<submission type>` are `es2`, `es3`, `es31`, `es32`, `gl30`, `gl31`, `gl32`, `gl33`, `gl40`, `gl41`, `gl42`, `gl43`, `gl44`, `gl45`, and `gl46`.
 
 - **Android**
 ```
