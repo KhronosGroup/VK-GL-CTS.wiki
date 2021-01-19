@@ -1,4 +1,4 @@
-**The Khronos Group Inc. intends to withdraw Vulkan CTS 1.1.5.x releases on 19 January 2021. Please read [the notice](https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/vulkancts/doc/vulkan-cts-withdrawal-2020-07.txt) for details**
+**The Khronos Group Inc. intends to withdraw Vulkan CTS 1.1.6.x releases on 22 April 2021. Please read [the notice](https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/vulkancts/doc/vulkan-cts-withdrawal-2020-10-2.txt) for details**
 
 ## Introduction
 
