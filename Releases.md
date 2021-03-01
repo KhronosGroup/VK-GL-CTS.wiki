@@ -25,7 +25,7 @@ git checkout <release tag>
 
 ## Latest release 
 
-[Vulkan CTS 1.2.5.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.2.5.1)
+[Vulkan CTS 1.2.5.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.2.5.2)
 
 ## Previous releases
 
