@@ -37,3 +37,7 @@ These releases are discontinued and are not valid for conformance submissions. T
 - [Vulkan CTS 1.1.5.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.1.5.0)
 - [Vulkan CTS 1.1.5.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.1.5.1)
 - [Vulkan CTS 1.1.5.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.1.5.2)
+- [Vulkan CTS 1.1.6.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.1.6.0)
+- [Vulkan CTS 1.1.6.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.1.6.1)
+- [Vulkan CTS 1.1.6.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.1.6.2)
+- [Vulkan CTS 1.1.6.3](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.1.6.3)
