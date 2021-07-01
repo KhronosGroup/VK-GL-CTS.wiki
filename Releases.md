@@ -25,7 +25,7 @@ git checkout <release tag>
 
 ## Latest release 
 
-[Vulkan CTS 1.2.6.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.2.6.1)
+[Vulkan CTS 1.2.6.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.2.6.2)
 
 ## Previous releases
 
@@ -47,7 +47,7 @@ Please see [releases](/KhronosGroup/VK-GL-CTS/releases) page for full list of pa
 
 ## Latest release
 
-[OpenGL CTS 4.6.0.3](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.0.3)
+[OpenGL CTS 4.6.1.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.1.0)
 
 ## Previous releases
 
