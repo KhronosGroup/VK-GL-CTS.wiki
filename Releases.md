@@ -55,4 +55,4 @@ Please see [releases](/KhronosGroup/VK-GL-CTS/releases) page for full list of pa
 
 # Withdrawn releases
 
-Please confirm that you are not using [a withdrawn release](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Withdrawn-releases)
+Please confirm that you are not using [a discontinued release](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases)
