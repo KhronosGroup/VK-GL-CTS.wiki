@@ -1,8 +1,35 @@
 # Table of Contents
+* [How a tag name is formed](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases/_edit#how-a-tag-name-is-formed)
 * [Vulkan CTS Releases](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases#vulkan-cts-releases)
 * [OpenGL ES CTS Releases](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases#opengl-es-cts-releases)
 * [OpenGL CTS Releases](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases#opengl-cts-releases)
 * [How to interpret the release status](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases#How-to-interpret-the-release-status)
+
+# How a tag name is formed
+
+VK-GL-CTS releases are git tags of form `<CTS name>-<API major>.<API minor>.<CTS major>.<CTS minor>` where `<API major>` and `<API minor>` match target API version, and `<CTS major>.<CTS minor>` is the CTS version.
+
+`<CTS name>` prefixes are as follows:
+ * Vulkan CTS: `vulkan-cts`
+ * OpenGL CTS: `opengl-cts`
+ * OpenGL ES CTS: `opengl-es-cts`
+
+For example, `vulkan-cts-1.2.6.1` is first bug-fix release (1) of seventh (6) major Vulkan CTS release for Vulkan API 1.2.
+
+All available tags are listed [here](/KhronosGroup/VK-GL-CTS/releases).
+
+To clone the repository and check out a specific release, run:
+
+```
+git clone https://github.com/KhronosGroup/VK-GL-CTS.git -b <release tag>
+```
+
+If you have existing clone of the repository you can check out specific release with:
+
+```
+git checkout <release tag>
+```
+
 
 # Vulkan CTS Releases
 
