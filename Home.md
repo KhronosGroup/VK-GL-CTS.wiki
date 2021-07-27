@@ -2,7 +2,7 @@
 
 VK-GL-CTS is a Khronos-maintained test suite for Vulkan, OpenGL, and OpenGL ES APIs. VK-GL-CTS have been built on dEQP framework, which is part of Android Open Source Project.
 
-Official releases are listed at the [Releases](Releases) page.
+Official releases are listed at the [Releases](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases) page.
 
 ## Getting started
 
