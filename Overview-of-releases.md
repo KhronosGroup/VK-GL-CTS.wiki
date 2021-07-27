@@ -1,5 +1,6 @@
 # Table of Contents
 * [Vulkan CTS Releases](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases#vulkan-cts-releases)
+* [OpenGL ES CTS Releases](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases#opengl-es-cts-releases)
 * [OpenGL CTS Releases](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases#opengl-cts-releases)
 * [How to interpret the release status](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases#How-to-interpret-the-release-status)
 
@@ -43,6 +44,21 @@
 | | | | |
 | Vulkan CTS 1.0.0.x | [Vulkan CTS 1.0.0.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.0.0.0)<br> [Vulkan CTS 1.0.0.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.0.0.1)<br>[Vulkan CTS 1.0.0.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.0.0.2)<br>[Vulkan CTS 1.0.0.3](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.0.0.3)<br>[Vulkan CTS 1.0.0.4](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.0.0.4) | **Discontinued** | First release on 19 May 2016 <br> Discontinued on [15 May 2018](https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/vulkancts/doc/vulkan-cts-withdrawal-2017-11.txt)| 
 
+# OpenGL ES CTS Releases
+
+| Release family | Tags | Status | Notes |
+|----------------|------|--------|-------|
+| OpenGL ES CTS 3.2.7.x | [OpenGL ES CTS 3.2.7.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.7.0)| **Active** | First release on 4 February 2021 |
+| | | |  |
+| OpenGL ES CTS 3.2.6.x | [OpenGL ES CTS 3.2.6.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.6.0)<br>[OpenGL ES CTS 3.2.6.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.6.1)<br>[OpenGL ES CTS 3.2.6.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.6.2)| **Allowed for conformance submission** | First release on 18 October 2019 |
+| | | |  |
+| OpenGL ES CTS 3.2.5.x | [OpenGL ES CTS 3.2.5.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.5.0)<br>[OpenGL ES CTS 3.2.5.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.5.1)| **Allowed for conformance submission** | First release on 1 June 2018 |
+| | | |  |
+| OpenGL ES CTS 3.2.4.x | [OpenGL ES CTS 3.2.4.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.4.0)| **Allowed for conformance submission** | First release on 22 September 2017 |
+| | | |  |
+| OpenGL ES CTS 3.2.3.x | [OpenGL ES CTS 3.2.3.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.3.0)<br>[OpenGL ES CTS 3.2.3.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.3.1)<br>[OpenGL ES CTS 3.2.3.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.3.2)| **Allowed for conformance submission** | First release on 24 April 2017 |
+| | | |  |
+| OpenGL ES CTS 3.2.2.x | [OpenGL ES CTS 3.2.2.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.2.0)| **Allowed for conformance submission** | First release on 24 January 2017 |
 # OpenGL CTS Releases
 
 | Release family | Tags | Status | Notes |
