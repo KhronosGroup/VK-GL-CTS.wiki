@@ -1,4 +1,9 @@
-# Vulkan CTS releases
+# Table of Contents
+* [Vulkan CTS Releases](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases#vulkan-cts-releases)
+* [OpenGL CTS Releases](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases#opengl-cts-releases)
+* [How to interpret the release status](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases#How-to-interpret-the-release-status)
+
+# Vulkan CTS Releases
 
 | Release family | Tags | Status | Notes |
 |----------------|------|--------|-------|
@@ -38,8 +43,15 @@
 | | | | |
 | Vulkan CTS 1.0.0.x | [Vulkan CTS 1.0.0.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.0.0.0)<br> [Vulkan CTS 1.0.0.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.0.0.1)<br>[Vulkan CTS 1.0.0.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.0.0.2)<br>[Vulkan CTS 1.0.0.3](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.0.0.3)<br>[Vulkan CTS 1.0.0.4](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.0.0.4) | **Discontinued** | First release on 19 May 2016 <br> Discontinued on [15 May 2018](https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/vulkancts/doc/vulkan-cts-withdrawal-2017-11.txt)| 
 
+# OpenGL CTS Releases
 
-# Explanation of status
+| Release family | Tags | Status | Notes |
+|----------------|------|--------|-------|
+| OpenGL CTS 4.6.1.x | [OpenGL CTS 4.6.1.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.1.0)| **Active** | First release on 1 July 2021 |
+| | | |  |
+| OpenGL CTS 4.6.0.x | [OpenGL CTS 4.6.0.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.0.0)<br>[OpenGL CTS 4.6.0.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.0.1)<br>[OpenGL CTS 4.6.0.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.0.2)<br>[OpenGL CTS 4.6.0.3](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.0.3)<br>| **Allowed for conformance submission** | First release on 21 December 2017 |
+
+# How to interpret the release status
 ## Active
 The release branch is under active development. Fixes and additional tests may be added. New release tags will be created from the branch.
 ## Allowed for conformance submission
