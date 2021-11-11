@@ -37,7 +37,7 @@ git checkout <release tag>
 |----------------|------|--------|-------|
 | Vulkan CTS 1.2.8.x |[Vulkan CTS 1.2.8.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.2.8.0)| **Active** | First release on 11 Nov 2021 <br> To be discontinued on 11 May 2023|
 | | | |  |
-| Vulkan CTS 1.2.7.x |[Vulkan CTS 1.2.7.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.2.7.2)<br> [Vulkan CTS 1.2.7.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.2.7.1)<br> [Vulkan CTS 1.2.7.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.2.7.0)| **Active** | First release on 22 July 2021 <br> To be discontinued on 23 January 2023|
+| Vulkan CTS 1.2.7.x |[Vulkan CTS 1.2.7.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.2.7.2)<br> [Vulkan CTS 1.2.7.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.2.7.1)<br> [Vulkan CTS 1.2.7.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.2.7.0)| **Allowed for conformance submissions** | First release on 22 July 2021 <br> To be discontinued on 23 January 2023|
 | | | |  |
 | Vulkan CTS 1.2.6.x | [Vulkan CTS 1.2.6.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.2.6.0)<br>[Vulkan CTS 1.2.6.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.2.6.1)<br>[Vulkan CTS 1.2.6.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.2.6.2) | **Allowed for conformance submissions** | First release on 6 April 2021 <br> To be discontinued on 7 October 2022|
 | | | |  |
