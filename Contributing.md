@@ -2,25 +2,25 @@ See [Adding Tests](Adding-Tests) page for technical details on how to implement 
 
 ## Branches
 
-In addition to `master` branch, VK-GL-CTS repository hosts several API-specific release branches. They follow the convention of `<CTS name>.<API major>.<API minor>.<CTS major>` where `<CTS name>` is one of:
+In addition to `main` branch, VK-GL-CTS repository hosts several API-specific release branches. They follow the convention of `<CTS name>.<API major>.<API minor>.<CTS major>` where `<CTS name>` is one of:
 
  * Vulkan CTS: `vulkan-cts`
  * OpenGL CTS: `opengl-cts`
  * OpenGL ES CTS: `opengl-es-cts`
 
-If you are contributing new tests or other improvements, they must always target `master` branch. Bug fixes on the other hand must be targeted to the earliest release branch where the bug occurs.
+If you are contributing new tests or other improvements, they must always target `main` branch. Bug fixes on the other hand must be targeted to the earliest release branch where the bug occurs.
 
 ## Coding Conventions
 
 dEQP is written in "traditional" C++ 98/03. Use of C++11 or newer is not *currently* allowed.
 
-dEQP coding conventions are described in [framework/delibs/coding_guidelines/de-coding-guidelines.html](/KhronosGroup/VK-GL-CTS/blob/master/framework/delibs/coding_guidelines/de-coding-guidelines.html)
+dEQP coding conventions are described in [framework/delibs/coding_guidelines/de-coding-guidelines.html](/KhronosGroup/VK-GL-CTS/blob/main/framework/delibs/coding_guidelines/de-coding-guidelines.html)
 
 See code under `framework/delibs/decpp` for more examples on desired style.
 
 ## Pull Requests
 
-Pull requests for new tests or features should target `master`, and bug fixes should target the release branch where the bug was first introduced in (for example `vulkan-cts-1.0.1` for a bug in test that was added in Vulkan CTS 1.0.1).
+Pull requests for new tests or features should target `main`, and bug fixes should target the release branch where the bug was first introduced in (for example `vulkan-cts-1.0.1` for a bug in test that was added in Vulkan CTS 1.0.1).
 
 ### History
 
