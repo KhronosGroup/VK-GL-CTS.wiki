@@ -1,6 +1,7 @@
 # Table of Contents
 * [How a tag name is formed](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases/_edit#how-a-tag-name-is-formed)
 * [Vulkan CTS Releases](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases#vulkan-cts-releases)
+* [Vulkan SC CTS Releases](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases#vulkan-sc-cts-releases)
 * [OpenGL ES CTS Releases](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases#opengl-es-cts-releases)
 * [OpenGL CTS Releases](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases#opengl-cts-releases)
 * [How to interpret the release status](https://github.com/KhronosGroup/VK-GL-CTS/wiki/Overview-of-releases#How-to-interpret-the-release-status)
@@ -11,6 +12,7 @@ VK-GL-CTS releases are git tags of form `<CTS name>-<API major>.<API minor>.<CTS
 
 `<CTS name>` prefixes are as follows:
  * Vulkan CTS: `vulkan-cts`
+ * Vulkan SC CTS: `vulkansc-cts`
  * OpenGL CTS: `opengl-cts`
  * OpenGL ES CTS: `opengl-es-cts`
 
@@ -84,6 +86,15 @@ git checkout <release tag>
 | Vulkan CTS 1.0.1.x | [Vulkan CTS 1.0.1.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.0.1.0) <br>[Vulkan CTS 1.0.1.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.0.1.1) <br>[Vulkan CTS 1.0.1.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.0.1.2)| **Discontinued** | First release on 2 September 2016 <br> Discontinued on [15 May 2018](https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/vulkancts/doc/vulkan-cts-withdrawal-2017-11.txt)| 
 | | | | |
 | Vulkan CTS 1.0.0.x | [Vulkan CTS 1.0.0.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.0.0.0)<br> [Vulkan CTS 1.0.0.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.0.0.1)<br>[Vulkan CTS 1.0.0.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.0.0.2)<br>[Vulkan CTS 1.0.0.3](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.0.0.3)<br>[Vulkan CTS 1.0.0.4](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkan-cts-1.0.0.4) | **Discontinued** | First release on 19 May 2016 <br> Discontinued on [15 May 2018](https://github.com/KhronosGroup/VK-GL-CTS/blob/master/external/vulkancts/doc/vulkan-cts-withdrawal-2017-11.txt)| 
+
+# Vulkan SC CTS Releases
+
+| Release family | Tags | Status | Notes |
+|----------------|------|--------|-------|
+| Vulkan SC CTS 1.0.1.x |[Vulkan SC CTS 1.0.1.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkansc-cts-1.0.1.1)<br> [Vulkan SC CTS 1.0.1.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkansc-cts-1.0.1.0)| **Active** | First release on 24 Aug 2022 <br> To be discontinued on TBD|
+| | | |  |
+| Vulkan SC CTS 1.0.0.x |[Vulkan SC CTS 1.0.0.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkansc-cts-1.0.0.0)| **Allowed for conformance submissions** | First release on 11 Feb 2022 <br> To be discontinued on TBD|
+
 
 # OpenGL ES CTS Releases
 
