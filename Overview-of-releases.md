@@ -100,7 +100,7 @@ git checkout <release tag>
 
 | Release family | Tags | Status | Notes |
 |----------------|------|--------|-------|
-| OpenGL ES CTS 3.2.9.x | [OpenGL ES CTS 3.2.9.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.9.1)<br> [OpenGL ES CTS 3.2.9.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.9.0)| **Active** | First release on 2 February 2023 |
+| OpenGL ES CTS 3.2.9.x | [OpenGL ES CTS 3.2.9.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.9.2)<br>[OpenGL ES CTS 3.2.9.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.9.1)<br> [OpenGL ES CTS 3.2.9.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.9.0)| **Active** | First release on 2 February 2023 |
 | | | |  |
 | OpenGL ES CTS 3.2.8.x | [OpenGL ES CTS 3.2.8.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.8.0)| **Allowed for conformance submission** | First release on 4 February 2022 |
 | | | |  |
