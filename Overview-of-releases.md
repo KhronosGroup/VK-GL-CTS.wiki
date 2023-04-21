@@ -119,7 +119,7 @@ git checkout <release tag>
 
 | Release family | Tags | Status | Notes |
 |----------------|------|--------|-------|
-| OpenGL CTS 4.6.3.x | [OpenGL CTS 4.6.3.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.3.1)<br> [OpenGL CTS 4.6.3.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.3.0)| **Active** | First release on 2 February 2023 |
+| OpenGL CTS 4.6.3.x | [OpenGL CTS 4.6.3.2](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.3.2)<br> [OpenGL CTS 4.6.3.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.3.1)<br> [OpenGL CTS 4.6.3.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.3.0)| **Active** | First release on 2 February 2023 |
 | | | |  |
 | OpenGL CTS 4.6.2.x | [OpenGL CTS 4.6.2.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.2.0)<br>[OpenGL CTS 4.6.2.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.2.1)| **Allowed for conformance submission** | First release on 4 February 2022 |
 | | | |  |
