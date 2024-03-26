@@ -101,7 +101,7 @@ git checkout <release tag>
 | | | |  |
 | Vulkan SC CTS 1.0.1.x |[Vulkan SC CTS 1.0.1.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkansc-cts-1.0.1.1)<br> [Vulkan SC CTS 1.0.1.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkansc-cts-1.0.1.0)| **Allowed for conformance submissions** | First release on 24 Aug 2022 <br> To be discontinued on 28 Jan 2025|
 | | | |  |
-| Vulkan SC CTS 1.0.0.x |[Vulkan SC CTS 1.0.0.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkansc-cts-1.0.0.0)| **Allowed for conformance submissions** | First release on 11 Feb 2022 <br> To be discontinued on [05 Mar 2024](https://github.com/KhronosGroup/VK-GL-CTS/blob/main/external/vulkancts/doc/vulkan-cts-withdrawal-2023-03.txt)|
+| Vulkan SC CTS 1.0.0.x |[Vulkan SC CTS 1.0.0.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/vulkansc-cts-1.0.0.0)| **Discontinued** | First release on 11 Feb 2022 <br> Discontinued on [05 Mar 2024](https://github.com/KhronosGroup/VK-GL-CTS/blob/main/external/vulkancts/doc/vulkan-cts-withdrawal-2023-03.txt)|
 
 
 # OpenGL ES CTS Releases
