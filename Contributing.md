@@ -16,7 +16,7 @@ The VK-GL-CTS is written in C++. Most of the coding conventions are enforced by 
 
 Note: the coding conventions of VK-GL-CTS were dramatically improved in 2024. Any change that was in-progress before the repo was reformatted would see non-trivial conflicts when directly rebased on or merged with tip of tree. The following procedure should be followed to make this rebase or merge both safe and trivial.
 
-## How to align existing branches to new format
+### How to align existing branches to new format
 
 Assume the branch `new-tests` was written against the older versions of VK-GL-CTS, and was intended to be applied to the `vulkan-cts-1.3.8` branch. Assume the git commit that reformatted the `vulkan-cts-1.3.8` branch is tagged as `reformat-vulkan-cts-1.3.8` and the last commit on that branch before is was reformatted is tagged as `before-reformat-vulkan-cts-1.3.8`.
 
@@ -28,7 +28,7 @@ The process of aligning a non-reformatted branch to the new formatting involves:
 4. Reformat (this will fix all the new changes).
 5. Amend the last merge commit.
 
-### Pre-requisites
+#### Pre-requisites
 To run the script, the following prerequisites are needed:
 
   - `clang-format`: Since clang-format's output is not fixed between versions, we use clang-format 16.0.4. Prebuilt binaries can be downloaded from here: https://github.com/llvm/llvm-project/releases/tag/llvmorg-16.0.4
@@ -44,7 +44,7 @@ To run the script, the following prerequisites are needed:
   - On windows, git bash is likely the best way to get bash.
 
 
-### Rebase method
+#### Rebase method
 
 ```bash
 # Back up the branch!
@@ -67,7 +67,7 @@ $ git commit -a --amend
 # Further rebase to tip-of-tree as usual
 ```
 
-## Merge method
+#### Merge method
 
 ```bash
 # Back up the branch!
