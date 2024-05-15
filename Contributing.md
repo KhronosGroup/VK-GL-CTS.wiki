@@ -12,11 +12,88 @@ If you are contributing new tests or other improvements, they must always target
 
 ## Coding Conventions
 
-dEQP is written in "traditional" C++ 98/03. Use of C++11 or newer is not *currently* allowed.
+The VK-GL-CTS is written in C++. Most of the coding conventions are enforced by clang-format. In general, it is enough to match the style of the code surrounding new code.
 
-dEQP coding conventions are described in [framework/delibs/coding_guidelines/de-coding-guidelines.html](/KhronosGroup/VK-GL-CTS/blob/main/framework/delibs/coding_guidelines/de-coding-guidelines.html)
+Note: the coding conventions of VK-GL-CTS were dramatically improved in 2024. Any change that was in-progress before the repo was reformatted would see non-trivial conflicts when directly rebased on or merged with tip of tree. The following procedure should be followed to make this rebase or merge both safe and trivial.
 
-See code under `framework/delibs/decpp` for more examples on desired style.
+## How to align existing branches to new format
+
+Assume the branch `new-tests` was written against the older versions of VK-GL-CTS, and was intended to be applied to the `vulkan-cts-1.3.8` branch. Assume the git commit that reformatted the `vulkan-cts-1.3.8` branch is tagged as `reformat-vulkan-cts-1.3.8` and the last commit on that branch before is was reformatted is tagged as `before-reformat-vulkan-cts-1.3.8`.
+
+The process of aligning a non-reformatted branch to the new formatting involves:
+
+1. Align with the parent branch before reformatting (this can be done by merging or rebasing, see below).
+2. Usual conflict resolution (manual).
+3. Merge or rebase with the parent branch after reformatting, using the changes in the branch `new-tests` when it comes to conflict resolution. These changes will contain everything new introduced by the branch compared to the parent branch, albeit not reformatted.
+4. Reformat (this will fix all the new changes).
+5. Amend the last merge commit.
+
+### Pre-requisites
+To run the script, the following prerequisites are needed:
+
+  - `clang-format`: Since clang-format's output is not fixed between versions, we use clang-format 16.0.4. Prebuilt binaries can be downloaded from here: https://github.com/llvm/llvm-project/releases/tag/llvmorg-16.0.4
+
+    - For Linux: https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.4/clang+llvm-16.0.4-x86_64-linux-gnu-ubuntu-22.04.tar.xz
+
+    - For MacOS: https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.4/clang+llvm-16.0.4-arm64-apple-darwin22.0.tar.xz
+
+    - For Windows: https://github.com/llvm/llvm-project/releases/download/llvmorg-16.0.4/LLVM-16.0.4-win64.exe
+
+  - Once downloaded, set the environment variable CTS_CLANG_FORMAT to /path/to/clang-16.0.4/bin/clang-format
+
+  - On windows, git bash is likely the best way to get bash.
+
+
+### Rebase method
+
+```bash
+# Back up the branch!
+$ git branch backup
+
+# Bring the branch up to date with the commit _before_ the reformat commit
+$ git rebase before-reformat-vulkan-cts-1.3.8
+
+# If there are conflicts, resolve as usual
+
+# Rebase over the reformat change.  Almost every file will conflict, but we resolve it by undoing the formatting.
+$ git rebase -Xtheirs reformat-vulkan-cts-1.3.8
+
+# Now redo the formatting.  Ignore the python error about `git diff`, that is expected.
+$ ./format_all.sh
+
+# Amend the commit
+$ git commit -a --amend
+
+# Further rebase to tip-of-tree as usual
+```
+
+## Merge method
+
+```bash
+# Back up the branch!
+$ git branch backup
+
+# Bring the branch up to date with the commit _just before_ the reformat commit
+$ git merge before-reformat-vulkan-cts-1.3.8
+
+# If there are conflicts, resolve as usual
+
+# Merge the reformat change.  Almost every file will conflict, but we resolve it by undoing the formatting.
+# Note that -Xtheirs is used for rebase, but -Xours for merge!
+$ git merge -Xours reformat-vulkan-cts-1.3.8
+
+# Now redo the formatting.  Ignore the python error about `git diff`, that is expected.
+$ ./format_all.sh
+
+# Amend the commit
+$ git commit -a --amend
+
+# Further rebase to tip-of-tree as usual
+```
+
+For `dev/` branches for in-flight extensions, please follow the **merge** strategy.
+
+**Blame**: In the event that `git blame` shows the reformat change, use the `--ignore-rev=` flag to exclude the reformat changes.
 
 ## Pull Requests
 
