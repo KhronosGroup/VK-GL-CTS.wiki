@@ -116,7 +116,9 @@ git checkout <release tag>
 
 | Release family | Tags | Status | Notes |
 |----------------|------|--------|-------|
-| OpenGL ES CTS 3.2.11.x |[OpenGL ES CTS 3.2.11.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.11.0)| **Active** | First release on 15 August 2024 |
+| OpenGL ES CTS 3.2.12.x |[OpenGL ES CTS 3.2.12.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.12.0)| **Active** | First release on 20 March 2025 |
+| | | |  |
+| OpenGL ES CTS 3.2.11.x |[OpenGL ES CTS 3.2.11.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.11.0)| **Allowed for conformance submission** | First release on 15 August 2024 |
 | | | |  |
 | OpenGL ES CTS 3.2.10.x |[OpenGL ES CTS 3.2.10.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.10.1)<br>[OpenGL ES CTS 3.2.10.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-es-cts-3.2.10.0)| **Allowed for conformance submission** | First release on 26 February 2024 |
 | | | |  |
@@ -139,7 +141,9 @@ git checkout <release tag>
 
 | Release family | Tags | Status | Notes |
 |----------------|------|--------|-------|
-| OpenGL CTS 4.6.5.x |[OpenGL CTS 4.6.5.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.5.0)| **Active** | First release on 15 August 2024 |
+| OpenGL CTS 4.6.6.x |[OpenGL CTS 4.6.6.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.6.0)| **Active** | First release on 20 March 2025 |
+| | | |  |
+| OpenGL CTS 4.6.5.x |[OpenGL CTS 4.6.5.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.5.0)| **Allowed for conformance submission** | First release on 15 August 2024 |
 | | | |  |
 | OpenGL CTS 4.6.4.x |[OpenGL CTS 4.6.4.1](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.4.1)<br>[OpenGL CTS 4.6.4.0](https://github.com/KhronosGroup/VK-GL-CTS/releases/tag/opengl-cts-4.6.4.0)| **Allowed for conformance submission** | First release on 26 February 2024 |
 | | | |  |
